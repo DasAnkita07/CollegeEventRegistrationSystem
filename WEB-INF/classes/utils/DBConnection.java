@@ -12,8 +12,8 @@ public class DBConnection {
             Class.forName("org.postgresql.Driver");
 
             con = DriverManager.getConnection(
-                "jdbc:postgresql://localhost:5432/college_events",
-                "postgres",
+                System.getenv("DB_URL"),
+                System.getenv("DB_USER"),
                 System.getenv("DB_PASSWORD")
             );
 
