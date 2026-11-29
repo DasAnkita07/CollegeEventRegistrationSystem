@@ -1,0 +1,465 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Styling */
+body {
+    background-color: #fff7ed;
+    color: #2b1b17;
+    font-family: Georgia, serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-top: 4px solid #4b1e16;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2b1b17;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links a:hover {
+    color: #b44212;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #b44212;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.college-name {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    color: #70413a;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 9vw, 120px);
+    font-weight: bold;
+    letter-spacing: -4px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    color: #b44212;
+    margin-top: 10px;
+}
+
+.tagline {
+    font-size: 22px;
+    font-weight: bold;
+    color: #9c411c;
+    margin-top: 40px;
+}
+
+.explore-btn {
+    margin-top: 50px;
+    background-color: #b44212;
+    color: white;
+    text-decoration: none;
+    padding: 18px 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border-radius: 4px;
+}
+
+.explore-btn:hover,
+.login-btn:hover {
+    background-color: #7f2e0b;
+}
+
+.scroll-text {
+    margin-top: 65px;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #8b8177;
+}
+
+/* General Sections */
+.about,
+.gallery,
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.about {
+    background-color: #f1e5d5;
+}
+
+.gallery {
+    background-color: #fff7ed;
+}
+
+#gallery h2,
+#gallery p {
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 25px;
+    overflow: hidden;
+    padding: 20px 10px;
+}
+
+.gallery-container img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.gallery-container {
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 25px;
+    width: max-content;
+    animation: galleryScroll 20s linear infinite;
+}
+
+.gallery-track img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.gallery-track:hover {
+    animation-play-state: paused;
+}
+
+@keyframes galleryScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.contact {
+    background-color: #f1e5d5;
+}
+
+.about h2,
+.gallery h2,
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    letter-spacing: 3px;
+}
+
+.about p,
+.gallery p,
+.contact p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #2b1b17;
+    color: #fff7ed;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation Improvements */
+.navbar {
+    border-bottom: 1px solid #d8c5ae;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #3b1f14;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #b54515;
+}
+
+.logo {
+    color: #8b351b;
+}
+
+/* Hero Section Improvements */
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, #f1dfcc 0%, transparent 25%),
+        radial-gradient(circle at 90% 80%, #f1dfcc 0%, transparent 25%);
+}
+
+.hero h1 {
+    color: #3b2018;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-style: italic;
+}
+
+/* Decorative Text */
+.hero::before {
+    content: "✦";
+    position: absolute;
+    left: 10%;
+    top: 25%;
+    font-size: 100px;
+    color: #b44212;
+    opacity: 0.15;
+}
+
+.hero::after {
+    content: "✧";
+    position: absolute;
+    right: 10%;
+    bottom: 20%;
+    font-size: 120px;
+    color: #b44212;
+    opacity: 0.15;
+}
+
+/* Button Styling */
+.explore-btn {
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+}
+
+/* Events Page */
+
+.events-section {
+    min-height: 85vh;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.events-section > h1 {
+    font-size: 50px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.events-subtitle {
+    font-size: 18px;
+    color: #70413a;
+    margin-bottom: 60px;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    background-color: #f1e5d5;
+    width: 300px;
+    padding: 35px 25px;
+    border: 1px solid #d8c5ae;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.event-card h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: #8b351b;
+}
+
+.event-card p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.event-date {
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.event-venue {
+    color: #70413a;
+}
+
+.event-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 25px;
+    background-color: #b44212;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 4px;
+}
+
+.event-btn:hover {
+    background-color: #7f2e0b;
+}
+
+/* Registration Page */
+
+.registration-section {
+    width: 90%;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #f1e5d5;
+    border: 1px solid #d8c5ae;
+    border-radius: 8px;
+}
+
+.registration-section h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.registration-section > p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #70413a;
+}
+
+.registration-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registration-section label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.registration-section input,
+.registration-section select {
+    padding: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #c8b39d;
+    border-radius: 4px;
+    background-color: #fff7ed;
+    font-size: 15px;
+}
+
+.submit-btn {
+    padding: 15px;
+    background-color: #b44212;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #7f2e0b;
+}
+
+/* Confirmation Page */
+
+.confirmation-section {
+    max-width: 700px;
+    margin: 100px auto;
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #f1e5d5;
+    border: 1px solid #d8c5ae;
+    border-radius: 8px;
+}
+
+.confirmation-section h1 {
+    color: #8b351b;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.confirmation-section p {
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.home-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #70413a;
+    text-decoration: none;
+    font-weight: bold;
+}
